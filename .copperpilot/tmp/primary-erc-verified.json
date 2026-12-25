@@ -1,0 +1,1087 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-24T06:35:40",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.1",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/026601ae-6973-4240-b46c-7085e9141d5f",
+            "violations": [
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R1]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.7493
+                            },
+                            "uuid": "6b55000c-5fc9-4280-a5f7-05daec264be2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R2]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.8255
+                            },
+                            "uuid": "a42cd213-b8b7-498e-a1cd-2c9886521289"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [U1]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.9017
+                            },
+                            "uuid": "7f279190-bb90-4c3b-9653-1c0d9be281c8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [U2]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.1049
+                            },
+                            "uuid": "663d8d4f-a68b-440d-8fd7-74f97eb04871"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C1]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.2827
+                            },
+                            "uuid": "8d9e0df8-bc2a-467d-8f24-e0a107a6adf4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C2]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.3589
+                            },
+                            "uuid": "04d12724-83fa-4070-9b2f-c16739bd962c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R3]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.4351
+                            },
+                            "uuid": "de438898-b05a-4353-a71c-66596b56faef"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [R4]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.5113
+                            },
+                            "uuid": "756b704c-bdfb-4d28-a555-e21fdeceee2f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [D1]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.5875
+                            },
+                            "uuid": "8e5ffac3-52d1-491c-a025-606d7e8df114"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [J2]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.6637
+                            },
+                            "uuid": "15373d2e-167a-4194-974e-2b1cbb5b8f2e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [U3]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 0.8636
+                            },
+                            "uuid": "e750b6c7-09e4-451c-87c6-69351963d8b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol F1 [F1]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.7399
+                            },
+                            "uuid": "5c808e33-26c3-4d6d-8de6-e8a800a1320b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [Q2]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.8161
+                            },
+                            "uuid": "def2e609-39ac-496f-8f5a-73f953722626"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol L2 [L1]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.0668
+                            },
+                            "uuid": "cff267c5-9c23-41fb-a942-eade1c794a2f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R6 [R6]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.143
+                            },
+                            "uuid": "db24ae96-a562-439a-b05d-10c617f5a653"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R7 [R7]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.2192
+                            },
+                            "uuid": "6ef60726-d765-46bb-ae5c-99656a03d724"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol Q2 [Q1]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 1.9431
+                            },
+                            "uuid": "af8b6913-82dc-49a3-93ae-338fa3192672"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C3]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.2954
+                            },
+                            "uuid": "189c4c2b-83d5-4078-9dbd-3bbec193b44e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C4]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.3716
+                            },
+                            "uuid": "da309687-028e-43a8-9443-5e212b99ffdb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [R5]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 2.0701
+                            },
+                            "uuid": "c817bd3e-08bd-4f39-b8f2-89d88126982b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C5]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.4478
+                            },
+                            "uuid": "eded4391-7d18-40c5-807a-dc9493228912"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [J3]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.524
+                            },
+                            "uuid": "c99150aa-fbdd-413b-a0a6-2391b25dae32"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW1]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 2.1463
+                            },
+                            "uuid": "80980ab6-4e0f-4f55-8d0b-0ec426769e25"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C6]",
+                            "pos": {
+                                "x": 1.5748,
+                                "y": 1.6002
+                            },
+                            "uuid": "0318c707-efee-4653-a0ae-e35ad87b5b96"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [U4]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 2.6797
+                            },
+                            "uuid": "26031387-20c4-4c1a-ac41-02e8810d452b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [U5]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 0.4953
+                            },
+                            "uuid": "ffc05999-a10b-4c34-b082-20f99ec31764"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol L1 [L2]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 3.0099
+                            },
+                            "uuid": "76dcf6a1-5971-4c3f-bbf1-e20334ea0d45"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R8 [R8]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 2.6924
+                            },
+                            "uuid": "340d3818-989a-4426-a1dd-dfcd17e06681"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C7]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 3.0861
+                            },
+                            "uuid": "a46e2e9f-9356-47b5-aa44-4dfd7fae3d8e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C12 [C12]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.5875
+                            },
+                            "uuid": "0c9058f6-f9bf-4ef4-9207-c0927e3f6263"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R9 [R9]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 2.7686
+                            },
+                            "uuid": "c2072f3b-8236-454e-9d06-4ba3ddc3119f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C13]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.6637
+                            },
+                            "uuid": "4f5798db-9c8c-48bf-9ea9-11f8bddb5ac4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C8]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 3.1623
+                            },
+                            "uuid": "884d59f8-8381-4e51-ab00-1d1f874f59fd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R11 [R10]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.7399
+                            },
+                            "uuid": "66f947db-3bcb-41e6-bb77-18627c64c5db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C11 [C11]",
+                            "pos": {
+                                "x": 1.6002,
+                                "y": 2.8448
+                            },
+                            "uuid": "21f01037-313c-456d-b5a9-6b1b80241710"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C9]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 3.2385
+                            },
+                            "uuid": "9f1c87c5-ee2f-4684-ae2f-afdf506c4b26"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C14 [C14]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.8161
+                            },
+                            "uuid": "b367f966-eb58-4da9-b6df-21e44fb3657c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol SW2 [SW2]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.8923
+                            },
+                            "uuid": "2394c917-bd1f-45ee-854e-0d86f34272c7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C10]",
+                            "pos": {
+                                "x": 0.5715,
+                                "y": 3.3147
+                            },
+                            "uuid": "26f391d7-05cd-4793-b2d6-127a3ffceb23"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 [SW3]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.9685
+                            },
+                            "uuid": "b0588e26-8b00-47a5-bbcf-fdd4d5921b8b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R12 [R11]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 2.0447
+                            },
+                            "uuid": "4a138f77-63ef-462c-a407-2c1a4d6fc56c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol D3 [D2]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 2.1209
+                            },
+                            "uuid": "1c1b38d7-f28d-47d0-a6f0-a660edf9314b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R10 [R14]",
+                            "pos": {
+                                "x": 2.6924,
+                                "y": 2.7305
+                            },
+                            "uuid": "8096c4b8-ed5e-48f4-b264-81e5eb20cc58"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol Q3 [Q3]",
+                            "pos": {
+                                "x": 2.6924,
+                                "y": 2.8067
+                            },
+                            "uuid": "9313da4c-3aec-405b-a277-7254a6aa9c50"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R15 [R12]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 0.4953
+                            },
+                            "uuid": "d13d7efa-453e-4205-8440-1fed0272ea32"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R16 [R13]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 0.5715
+                            },
+                            "uuid": "de7c6e15-106a-4dac-bf80-00842176d838"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [U6]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 0.6477
+                            },
+                            "uuid": "24ae5dae-ead7-4989-8cff-f4e49367dcea"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C15]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 0.9525
+                            },
+                            "uuid": "9bfaac4d-1308-4a41-9b3f-9ce0e1bdeefd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol BZ1 [BZ1]",
+                            "pos": {
+                                "x": 2.6924,
+                                "y": 2.9337
+                            },
+                            "uuid": "234c0b0e-dc58-4dc5-8bec-173366b457b6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C16]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 1.0287
+                            },
+                            "uuid": "43aa2de3-d87e-46f8-8ba5-ca5467cf6b01"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U7 [U7]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 1.1049
+                            },
+                            "uuid": "60ec06b4-5822-4135-86bc-1d83993d1cd4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [D3]",
+                            "pos": {
+                                "x": 2.6924,
+                                "y": 3.0099
+                            },
+                            "uuid": "a3d192ea-19a2-4af5-9c04-20354a4b1292"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C19 [C17]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 1.3335
+                            },
+                            "uuid": "52110c18-d38b-46b6-9ebc-1301d67360db"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [J4]",
+                            "pos": {
+                                "x": 2.6924,
+                                "y": 3.0861
+                            },
+                            "uuid": "e2e8ad2e-95d5-41e5-a5d7-8dc0a1fa8d9f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U8 [U8]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 1.4097
+                            },
+                            "uuid": "9f72dc88-e714-4a41-b4f9-8fe1ece21009"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C20 [C18]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 1.8161
+                            },
+                            "uuid": "77f72b56-53f8-4075-a74c-d74db01cb3b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C21 [C19]",
+                            "pos": {
+                                "x": 3.8608,
+                                "y": 1.8923
+                            },
+                            "uuid": "fbd50498-3317-423c-85fd-294bb91b0cd9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol J5 [J6]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.6416
+                            },
+                            "uuid": "96c4cf0d-f05c-4257-91d3-4e0107dc79fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R13 [R16]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.8956
+                            },
+                            "uuid": "e8f5bd63-1d91-4bbc-b395-f65ac9a34707"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R14 [R17]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.9718
+                            },
+                            "uuid": "e03037ec-7a48-463a-8ea6-e43b17a002c9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C15 [C22]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 3.048
+                            },
+                            "uuid": "fb349496-9f02-4d11-b66e-53814ade1d0d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C23]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 3.1242
+                            },
+                            "uuid": "8bf1b6bc-35d6-4124-88ab-70b5e501c684"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U10 [U9]",
+                            "pos": {
+                                "x": 4.9149,
+                                "y": 0.8636
+                            },
+                            "uuid": "a22c1a12-f20f-4174-a3d0-2428ce75e0eb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C23 [C20]",
+                            "pos": {
+                                "x": 4.9149,
+                                "y": 1.3208
+                            },
+                            "uuid": "cdb5ab37-9e45-4a65-b967-5006bd1e4350"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C24 [C21]",
+                            "pos": {
+                                "x": 4.9149,
+                                "y": 1.397
+                            },
+                            "uuid": "10c27f7b-afc0-44df-999d-4c1ccad8547d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R18 [R15]",
+                            "pos": {
+                                "x": 4.9149,
+                                "y": 1.4732
+                            },
+                            "uuid": "1a5af288-3e3d-46b4-a158-44b5addbc2e6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol J6 [J5]",
+                            "pos": {
+                                "x": 4.9149,
+                                "y": 1.5494
+                            },
+                            "uuid": "7a6ce813-a82e-4c0e-94b6-d964c8e92678"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol U9 [U10]",
+                            "pos": {
+                                "x": 4.8514,
+                                "y": 2.6797
+                            },
+                            "uuid": "73b293b7-9807-4230-b2fa-73e00fc9022d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol R17 [R18]",
+                            "pos": {
+                                "x": 4.8514,
+                                "y": 2.9337
+                            },
+                            "uuid": "2013a8dd-8dc3-45db-969e-1b097aeb9293"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'cansat'",
+                    "items": [
+                        {
+                            "description": "Symbol C22 [C24]",
+                            "pos": {
+                                "x": 4.8514,
+                                "y": 3.0099
+                            },
+                            "uuid": "f8f6fe9e-d0ee-4e2e-a372-4a9787adeaed"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                }
+            ]
+        }
+    ],
+    "source": "StratoLink-TM.kicad_sch"
+}
